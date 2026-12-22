@@ -1,6 +1,6 @@
 cask "afk@preview" do
-  version "0.1.0-rc.24"
-  sha256 "1371797b84c785b16ad5271409779a2e415c4fef11247d9e32f757845e02cc93"
+  version "0.1.0-rc.25"
+  sha256 "4874566324e25d9c7e11210f461005611a0fcf71825f1953015cfc64be0fcfcf"
 
   url "https://github.com/JesusPaz/afk/releases/download/v#{version}/AFK-v#{version}-macOS.zip"
   name "AFK"
